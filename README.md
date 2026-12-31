@@ -2,10 +2,10 @@
 
 # Berke Güleryüz
 
-**Full-Stack & Blockchain Developer ~ IT Project Manager**
+**Full-Stack, Blockchain & Game Developer ~ IT Project Manager**
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=E8853D&center=true&vCenter=true&repeat=true&width=500&height=40&lines=Cross-Chain+Platforms+for+EVM;3D+Web+Experiences+with+Three.js+%26+Spline;Next.js+%7C+Solidity+%7C+GSAP+%7C+Node.js" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=E8853D&center=true&vCenter=true&repeat=true&width=500&height=40&lines=Mobile+Games+with+Unity+6+%26+C%23;Cross-Chain+Platforms+for+EVM;3D+Web+Experiences+with+Three.js+%26+Spline;Next.js+%7C+Unity+%7C+Solidity+%7C+Node.js" alt="Typing SVG" />
 </a>
 
 ![](https://komarev.com/ghpvc/?username=berkeguleryuz&color=E8853D&style=flat-square&label=views)
@@ -20,14 +20,16 @@
 const berke = {
   website: "https://www.berkeguleryuz.com",
   location: "Berlin",
-  role: "Full-Stack & Blockchain Developer || IT Project Manager",
+  role: "Full-Stack, Blockchain & Game Developer || IT Project Manager",
   workStyle: "On-Site | Hybrid | Remote",
-  knowledge: "Solidity | Next.js | Hono | React | React Native | Node.js | Python / FastAPI | PostgreSQL | Docker | CI/CD | Wagmi | Viem | GSAP | Ethers | Framer Motion | Anime.js",
-  currently: "Learning FastAPI & Python",
+  knowledge: "Unity | C# / .NET | Solidity | Next.js | Hono | React | React Native | Node.js | Python / FastAPI | PostgreSQL | Supabase | Docker | CI/CD with GitHub Actions | Wagmi | Viem | GSAP | Ethers | Framer Motion | Anime.js",
+  currently: "Building mobile games with Unity 6 at Smilo Games",
   focus: [
     "Full-Stack Platforms",
     "SaaS Projects",
     "AI Agents",
+    "Mobile Games with Unity & C#",
+    "CI/CD & Automated Testing",
     "3D Web with GSAP, Three.js, Spline & Blender",
     "Server Actions & Backend Architecture",
     "Futuristic Ideas"
@@ -44,6 +46,7 @@ const berke = {
 
 | Project | Category | Link |
 |--------|----------|------|
+|  Smilo Games | Mobile Game Studio · Unity | [smilogames.com](https://smilogames.com) |
 |  OnChainWin | Blockchain · EVM | [onchainwin.com](https://onchainwin.com) |
 |  Uygun Davet| Celebration Planner with Website | [uygundavet.com](https://uygundavet.com) |
 |  Arclore | NFT Marketplace & Launchpad & Game Studio | [arclore.xyz](https://arclore.xyz) |
@@ -51,6 +54,8 @@ const berke = {
 |  TsurugiMarket | NFT Marketplace | [tsurugi.xyz](https://tsurugi.xyz) |
 |  WGroup GmbH | Corporate · Web | [wgroupgmbh.eu](https://wgroupgmbh.eu) |
 |  Clodron | AI · Automation | [clodron.com](https://clodron.com) |
+
+<sub>Games on the App Store: [Chocolate Cream It](https://apps.apple.com/app/id6839610208) · [Shardfall](https://apps.apple.com/app/id6842965286) · [Tideglass](https://apps.apple.com/app/id6838359946)</sub>
 
 <sub>+ AI automations · Blockchain automations · Onchain bots · Prediction market bots · and a lot more</sub>
 
@@ -61,6 +66,7 @@ const berke = {
 ├── ai-agents/
 ├── ai-automations/
 ├── blockchain/
+├── games/
 ├── web/
 ├── social-media/
 ├── bots&automations/
@@ -133,6 +139,16 @@ const berke = {
     <td align="center" width="110"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langfuse-color.svg" width="40" /><br><sub>Langfuse</sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/n8n" width="40" /><br><sub>n8n</sub></td>
   </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=unity" width="40" /><br><sub>Unity</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cs" width="40" /><br><sub>C#</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=dotnet" width="40" /><br><sub>.NET</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vitest" width="40" /><br><sub>Vitest</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/reactquery" width="40" /><br><sub>TanStack</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/drizzle" width="40" /><br><sub>Drizzle</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/coolify" width="40" /><br><sub>Coolify</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/hetzner" width="40" /><br><sub>Hetzner</sub></td>
+  </tr>
 </table>
 </div>
 
@@ -150,12 +166,12 @@ const berke = {
 
 <div align="center">
 
-[![LinkedIn](https://go-skill-icons.vercel.app/api/icons?i=linkedin)](https://linkedin.com/in/berke-guleryuz)&nbsp;&nbsp;
-[![X](https://go-skill-icons.vercel.app/api/icons?i=x)](https://x.com/Omegayon)&nbsp;&nbsp;
-[![Instagram](https://go-skill-icons.vercel.app/api/icons?i=instagram)](https://instagram.com/berkeguleryuz)&nbsp;&nbsp;
-[![Reddit](https://go-skill-icons.vercel.app/api/icons?i=reddit)](https://reddit.com/user/omegayon)&nbsp;&nbsp;
-[![Discord](https://go-skill-icons.vercel.app/api/icons?i=discord)](https://discord.com/users/500308032610238465)&nbsp;&nbsp;
-[![Telegram](https://go-skill-icons.vercel.app/api/icons?i=telegram)](https://t.me/berkeguleryuz)
+<a href="https://linkedin.com/in/berke-guleryuz"><img src="assets/social/linkedin.svg" width="48" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="https://x.com/Omegayon"><img src="assets/social/x.svg" width="48" alt="X" /></a>&nbsp;&nbsp;
+<a href="https://instagram.com/berkeguleryuz"><img src="assets/social/instagram.svg" width="48" alt="Instagram" /></a>&nbsp;&nbsp;
+<a href="https://reddit.com/user/omegayon"><img src="assets/social/reddit.svg" width="48" alt="Reddit" /></a>&nbsp;&nbsp;
+<a href="https://discord.com/users/500308032610238465"><img src="assets/social/discord.svg" width="48" alt="Discord" /></a>&nbsp;&nbsp;
+<a href="https://t.me/berkeguleryuz"><img src="assets/social/telegram.svg" width="48" alt="Telegram" /></a>
 
 </div>
 
