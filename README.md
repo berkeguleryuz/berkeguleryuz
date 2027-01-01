@@ -5,7 +5,7 @@
 **Full-Stack, Blockchain & Game Developer ~ IT Project Manager**
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=E8853D&center=true&vCenter=true&repeat=true&width=500&height=40&lines=Mobile+Games+with+Unity+6+%26+C%23;Cross-Chain+Platforms+for+EVM;3D+Web+Experiences+with+Three.js+%26+Spline;Next.js+%7C+Unity+%7C+Solidity+%7C+Node.js" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=E8853D&center=true&vCenter=true&repeat=true&width=500&height=40&lines=Next.js+%7C+Solidity+%7C+Unity+%7C+Python;Games+%26+Mobile+Games+with+Unity;Cross-Chain+Platforms+for+EVM;3D+Web+Experiences+with+Three.js+%26+Spline" alt="Typing SVG" />
 </a>
 
 ![](https://komarev.com/ghpvc/?username=berkeguleryuz&color=E8853D&style=flat-square&label=views)
@@ -22,13 +22,13 @@ const berke = {
   location: "Berlin",
   role: "Full-Stack, Blockchain & Game Developer || IT Project Manager",
   workStyle: "On-Site | Hybrid | Remote",
-  knowledge: "Unity | C# / .NET | Solidity | Next.js | Hono | React | React Native | Node.js | Python / FastAPI | PostgreSQL | Supabase | Docker | CI/CD with GitHub Actions | Wagmi | Viem | GSAP | Ethers | Framer Motion | Anime.js",
-  currently: "Building mobile games with Unity 6 at Smilo Games",
+  knowledge: "Next.js | Solidity | Unity | Python / FastAPI | C# / .NET | Hono | React | React Native | Node.js | PostgreSQL | Supabase | Docker | CI/CD with GitHub Actions | Wagmi | Viem | GSAP | Ethers | Framer Motion | Anime.js",
+  currently: "Building games & mobile games with Unity at Smilo Games",
   focus: [
     "Full-Stack Platforms",
     "SaaS Projects",
     "AI Agents",
-    "Mobile Games with Unity & C#",
+    "Games & Mobile Games with Unity & C#",
     "CI/CD & Automated Testing",
     "3D Web with GSAP, Three.js, Spline & Blender",
     "Server Actions & Backend Architecture",
@@ -46,7 +46,7 @@ const berke = {
 
 | Project | Category | Link |
 |--------|----------|------|
-|  Smilo Games | Mobile Game Studio · Unity | [smilogames.com](https://smilogames.com) |
+|  Smilo Games | Games & Mobile Games · Unity | [smilogames.com](https://smilogames.com) |
 |  OnChainWin | Blockchain · EVM | [onchainwin.com](https://onchainwin.com) |
 |  Uygun Davet| Celebration Planner with Website | [uygundavet.com](https://uygundavet.com) |
 |  Arclore | NFT Marketplace & Launchpad & Game Studio | [arclore.xyz](https://arclore.xyz) |
@@ -81,35 +81,36 @@ const berke = {
 <table>
   <tr>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nextjs" width="40" /><br><sub>Next.js</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=solidity" width="40" /><br><sub>Solidity</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=unity" width="40" /><br><sub>Unity</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" width="40" /><br><sub>Python</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=react" width="40" /><br><sub>React</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts" width="40" /><br><sub>TypeScript</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=solidity" width="40" /><br><sub>Solidity</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tailwind" width="40" /><br><sub>Tailwind</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=threejs" width="40" /><br><sub>Three.js</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nodejs" width="40" /><br><sub>Node.js</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=graphql" width="40" /><br><sub>GraphQL</sub></td>
   </tr>
   <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nodejs" width="40" /><br><sub>Node.js</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=graphql" width="40" /><br><sub>GraphQL</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mongodb" width="40" /><br><sub>MongoDB</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=prisma" width="40" /><br><sub>Prisma</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mysql" width="40" /><br><sub>MySQL</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=express" width="40" /><br><sub>Express</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=figma" width="40" /><br><sub>Figma</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=blender" width="40" /><br><sub>Blender</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=electron" width="40" /><br><sub>Electron</sub></td>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/expo/white" width="40" /><br><sub>Expo</sub></td>
   </tr>
   <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" width="40" /><br><sub>Python</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=electron" width="40" /><br><sub>Electron</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/expo/white" width="40" /><br><sub>Expo</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=fastapi" width="40" /><br><sub>FastAPI</sub></td>
     <td align="center" width="110"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" width="40" /><br><sub>LangChain</sub></td>
     <td align="center" width="110"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" width="40" /><br><sub>LangGraph</sub></td>
     <td align="center" width="110"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langsmith-color.svg" width="40" /><br><sub>LangSmith</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=redis" width="40" /><br><sub>Redis</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=react" width="40" /><br><sub>React Native</sub></td>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/hono" width="40" /><br><sub>Hono</sub></td>
   </tr>
   <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/hono" width="40" /><br><sub>Hono</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker" width="40" /><br><sub>Docker</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=githubactions" width="40" /><br><sub>CI/CD</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nginx" width="40" /><br><sub>Nginx</sub></td>
@@ -117,9 +118,9 @@ const berke = {
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=bash" width="40" /><br><sub>Bash</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" width="40" /><br><sub>PostgreSQL</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=supabase" width="40" /><br><sub>Supabase</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=aws" width="40" /><br><sub>AWS</sub></td>
   </tr>
   <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=aws" width="40" /><br><sub>AWS</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=gcp" width="40" /><br><sub>GCP</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vercel" width="40" /><br><sub>Vercel</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cloudflare" width="40" /><br><sub>Cloudflare</sub></td>
@@ -127,9 +128,9 @@ const berke = {
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/zod" width="40" /><br><sub>Zod</sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="40" /><br><sub>Playwright</sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/greensock" width="40" /><br><sub>GSAP</sub></td>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/framer/white" width="40" /><br><sub>Framer Motion</sub></td>
   </tr>
   <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/framer/white" width="40" /><br><sub>Framer Motion</sub></td>
     <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/hardhat-icon.svg" width="40" /><br><sub>Hardhat</sub></td>
     <td align="center" width="110"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/ethers.svg" width="40" /><br><sub>Ethers.js</sub></td>
     <td align="center" width="110"><img src="https://raw.githubusercontent.com/wevm/viem/main/site/public/icon-dark.png" width="40" /><br><sub>Viem</sub></td>
@@ -137,10 +138,9 @@ const berke = {
     <td align="center" width="110"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="40" /><br><sub>Claude</sub></td>
     <td align="center" width="110"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" width="40" /><br><sub>Hugging Face</sub></td>
     <td align="center" width="110"><img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langfuse-color.svg" width="40" /><br><sub>Langfuse</sub></td>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/n8n" width="40" /><br><sub>n8n</sub></td>
   </tr>
   <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=unity" width="40" /><br><sub>Unity</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/n8n" width="40" /><br><sub>n8n</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cs" width="40" /><br><sub>C#</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=dotnet" width="40" /><br><sub>.NET</sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vitest" width="40" /><br><sub>Vitest</sub></td>
