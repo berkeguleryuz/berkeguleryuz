@@ -49,6 +49,7 @@ const berke = {
 |  Smilo Games | Games & Mobile Games · Unity | [smilogames.com](https://smilogames.com) |
 |  WCastory | Professional Network for Screen Talent | [wcastory.com](https://wcastory.com) |
 |  iRabt | AI · Healthcare Recruitment | [irabt.com](https://www.irabt.com) |
+|  BusyFlix | Business Education · Streaming | [busyflix.com](https://www.busyflix.com) |
 |  Lucea | Aesthetic Recruitment Platform | [lucea.ae](https://www.lucea.ae) |
 |  Deli Event | Event Production · Web | [delievent.com](https://www.delievent.com) |
 |  OnChainWin | Blockchain · EVM | [onchainwin.com](https://onchainwin.com) |
