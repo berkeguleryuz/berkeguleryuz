@@ -47,13 +47,17 @@ const berke = {
 | Project | Category | Link |
 |--------|----------|------|
 |  Smilo Games | Games & Mobile Games · Unity | [smilogames.com](https://smilogames.com) |
+|  WCastory | Professional Network for Screen Talent | [wcastory.com](https://wcastory.com) |
+|  iRabt | AI · Healthcare Recruitment | [irabt.com](https://www.irabt.com) |
+|  Lucea | Aesthetic Recruitment Platform | [lucea.ae](https://www.lucea.ae) |
+|  Deli Event | Event Production · Web | [delievent.com](https://www.delievent.com) |
 |  OnChainWin | Blockchain · EVM | [onchainwin.com](https://onchainwin.com) |
 |  Uygun Davet| Celebration Planner with Website | [uygundavet.com](https://uygundavet.com) |
 |  Arclore | NFT Marketplace & Launchpad & Game Studio | [arclore.xyz](https://arclore.xyz) |
 |  Davet Yolla | Drag & Drop Celebration Planner | [davetyolla.com](https://davetyolla.com) |
-|  TsurugiMarket | NFT Marketplace | [tsurugi.xyz](https://tsurugi.xyz) |
 |  WGroup GmbH | Corporate · Web | [wgroupgmbh.eu](https://wgroupgmbh.eu) |
 |  Clodron | AI · Automation | [clodron.com](https://clodron.com) |
+|  Berke Güleryüz | Personal Website & Portfolio | [berkeguleryuz.com](https://www.berkeguleryuz.com) |
 
 <sub>Games on the App Store: [Chocolate Cream It](https://apps.apple.com/app/id6839610208) · [Shardfall](https://apps.apple.com/app/id6842965286) · [Tideglass](https://apps.apple.com/app/id6838359946)</sub>
 
